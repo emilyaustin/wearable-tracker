@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-09-01",
+  "last_updated": "2026-10-01",
   "companies": [
     {
       "name": "Apple",
@@ -12,9 +12,9 @@
       "jurisdiction": "US",
       "jurisdiction_group": "US",
       "monitor_url": "https://www.apple.com/legal/transparency/",
-      "last_checked": "2026-09-01",
-      "last_changed": "2025-06-04",
-      "content_hash": "30668cc7e5bf96bd8b44aac0c96954dcc77a53f76231e2626e04978d1743bbea"
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
+      "content_hash": "36fbce99d74106d6029ed7fb9f665950a3f4bf9829e84e88ed6ecdac5648c68f"
     },
     {
       "name": "Google / Fitbit",
@@ -27,9 +27,9 @@
       "jurisdiction": "US",
       "jurisdiction_group": "US",
       "monitor_url": "https://transparencyreport.google.com/user-data/overview",
-      "last_checked": "2026-09-01",
-      "last_changed": "2026-09-01",
-      "content_hash": "29556e2aac5d66ec1b2238ded39b6c1452ef4579a489d7d32e14e6a81ce07814"
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
+      "content_hash": "30bbf3f9f094a86d07a03813ce70928439a996e04b1df0e42c7676e760cd68bc"
     },
     {
       "name": "Garmin",
@@ -42,9 +42,9 @@
       "jurisdiction": "US",
       "jurisdiction_group": "US",
       "monitor_url": "https://www.garmin.com/en-US/forms/lawenforcement/",
-      "last_checked": "2026-09-01",
-      "last_changed": "2026-09-01",
-      "content_hash": "7fb09e08378ab40c36a0e030685d9b145af8a40978c50249afd0c41b89445f95"
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
+      "content_hash": "bd8ef34003d1e24150324aa47307ac173ab369289fb5b21cab7583be12b525ee"
     },
     {
       "name": "Oura",
@@ -57,9 +57,9 @@
       "jurisdiction": "FI",
       "jurisdiction_group": "EU",
       "monitor_url": "https://ouraring.com/privacy-policy",
-      "last_checked": "2026-09-01",
+      "last_checked": "2026-10-01",
       "last_changed": null,
-      "content_hash": "590a0fc765d6ef6aa51bf3a0c25fa245baf7a43914b33f9d64837ed3ed64e497"
+      "content_hash": "748a411e7665aedc8670125761291ec746a4a4c691ed9d4a2d6f9f072a94bc32"
     },
     {
       "name": "WHOOP",
@@ -87,9 +87,9 @@
       "jurisdiction": "KR",
       "jurisdiction_group": "OTHER",
       "monitor_url": "https://www.samsung.com/us/about-us/digital-responsibility/privacy/",
-      "last_checked": "2026-09-01",
-      "last_changed": "2026-09-01",
-      "content_hash": "02ff57fea0ff7f454cd512911f65e30eb9f6937b84b2a6be25a1647096db2394"
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
+      "content_hash": "e0bc530cfdd607bfd00c1335c8e9ac3a5183ee9536b0368486884ca8558a1ba8"
     },
     {
       "name": "Polar",
@@ -102,9 +102,9 @@
       "jurisdiction": "FI",
       "jurisdiction_group": "EU",
       "monitor_url": "https://www.polar.com/en/legal/privacy-policy",
-      "last_checked": "2026-09-01",
-      "last_changed": "2026-09-01",
-      "content_hash": "337559d18263cedb52d99a41350c32d5862fc06630b1b1d1f6140226f88fcadb"
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
+      "content_hash": "007ddcfe9100f163fd87ab501bbbfaddf0dca67a9ddf0d5cb72e340d241c6f25"
     },
     {
       "name": "Coros",
@@ -117,7 +117,7 @@
       "jurisdiction": "US",
       "jurisdiction_group": "US",
       "monitor_url": "https://www.coros.com/legal/privacy-policy",
-      "last_checked": "2026-09-01",
+      "last_checked": "2026-10-01",
       "last_changed": null,
       "content_hash": "8c94a679a9757c51132acf2681342d7b93fb7628f0af32e1a998553403916960"
     },
@@ -132,9 +132,9 @@
       "jurisdiction": "FI",
       "jurisdiction_group": "EU",
       "monitor_url": "https://www.suunto.com/en-us/Privacy-Policy/",
-      "last_checked": "2026-09-01",
+      "last_checked": "2026-10-01",
       "last_changed": null,
-      "content_hash": "480a08834bb0b9ec63b6d597e379cdfd888ab724a2961c86316a3099f062f9f2"
+      "content_hash": "3fff790a88f787916dee40b685c51987ad6a85d79c34620c136f50be84e232c8"
     },
     {
       "name": "Ultrahuman",
@@ -147,7 +147,7 @@
       "jurisdiction": "IN",
       "jurisdiction_group": "OTHER",
       "monitor_url": "https://www.ultrahuman.com/privacy-policy",
-      "last_checked": "2026-09-01",
+      "last_checked": "2026-10-01",
       "last_changed": null,
       "content_hash": "7c040f8633b8823d72ed63da9b3b2dfe9846e912c66a64c9433ec9c4815d76c2"
     },
@@ -162,9 +162,9 @@
       "jurisdiction": "NL",
       "jurisdiction_group": "EU",
       "monitor_url": "https://us.amazfit.com/pages/privacy-policy",
-      "last_checked": "2026-09-01",
-      "last_changed": "2026-09-01",
-      "content_hash": "176d439674f186833836b61d4c2ae356c8a95d1e398c425e14a5650d99cfed24"
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
+      "content_hash": "bcebfaa016d722d8ee74e492ee963c0b88e30eff7801b1ae12af56393d5b589e"
     },
     {
       "name": "Withings",
@@ -177,8 +177,8 @@
       "jurisdiction": "FR",
       "jurisdiction_group": "EU",
       "monitor_url": "https://www.withings.com/us/en/legal/privacy-policy",
-      "last_checked": "2026-09-01",
-      "last_changed": "2026-09-01",
+      "last_checked": "2026-10-01",
+      "last_changed": "2026-10-01",
       "content_hash": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
     }
   ]
